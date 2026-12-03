@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>News Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f2f2f2;
+}
+header {
+background: darkblue;
+color: white;
+text-align: center;
+padding: 2rem;
+font-size: 2vw;
+}
+nav {
+background: #222;
+padding: 1rem;
+display: flex;
+justify-content: center;
+gap: 2rem;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+}
+.container {
+width: 90%;
+margin: 2rem auto;
+display: flex;
+gap: 1.5rem;
+}
+.news {
+background: white;
+padding: 1.5rem;
+flex: 3;
+border-radius: 8px;
+}
+.sidebar {
+background: lightblue;
+padding: 1.5rem;
+flex: 1;
+border-radius: 8px;
+}
+footer {
+background: #222;
+color: white;
+text-align: center;
+padding: 1rem;
+}
+/* Tablet breakpoint */
+@media (max-width: 768px) {
+header {
+font-size: 3vw;
+}
+.container {
+
+width: 95%;
+flex-direction: column;
+}
+}
+/* Mobile breakpoint */
+@media (max-width: 480px) {
+header {
+font-size: 4vw;
+padding: 1rem;
+}
+nav {
+flex-direction: column;
+align-items: center;
+gap: 1rem;
+}
+.container {
+width: 95%;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Daily News</h1>
+<p>Your Source of Latest News</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">National</a>
+<a href="#">Sports</a>
+<a href="#">Technology</a>
+</nav>
+<main class="container">
+
+<section class="news">
+<h2>Latest News</h2>
+<article>
+<h3>Technology is Changing the World</h3>
+<p>New technologies are making communication, education and daily life
+easier.</p>
+</article>
+<article>
+<h3>Sports Updates</h3>
+<p>Major sports events are attracting audiences from around the world.</p>
+</article>
+</section>
+<aside class="sidebar">
+<h2>Trending News</h2>
+<p>1. Latest Technology</p>
+<p>2. Cricket Updates</p>
+<p>3. Education News</p>
+</aside>
+</main>
+<footer>
+<p>© 2026 Daily News Portal</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Profile</title>
+<style>
+/* Element Selector */
+body {
+font-family: Arial;
+background-color: #f2f2f2;
+color: #333;
+}
+/* ID Selector */
+#heading {
+background-color: maroon;
+color: white;
+text-align: center;
+padding: 20px;
+}
+/* Class Selector */
+.profile {
+background-color: white;
+margin: 20px;
+padding: 20px;
+border: 2px solid maroon;
+border-radius: 10px;
+}
+/* Attribute Selector */
+input[type="text"] {
+
+padding: 8px;
+border: 1px solid gray;
+}
+/* Combined Selector */
+.profile h2 {
+color: darkred;
+}
+/* Specificity Example */
+p {
+color: blue;
+}
+.info {
+color: green;
+}
+#special {
+color: red;
+}
+/* Inheritance */
+.profile {
+font-family: Arial;
+}
+button {
+background-color: maroon;
+color: white;
+padding: 10px;
+border: none;
+}
+</style>
+</head>
+<body>
+<header id="heading">
+<h1>Student Profile</h1>
+
+<p style="color: white;">Chitkara University</p>
+</header>
+<section class="profile">
+<h2>Personal Information</h2>
+<p class="info">Name: Dhareya</p>
+<p>Course: CSE Core</p>
+<p>Group: G5</p>
+<p>University: Chitkara University</p>
+<h2>Student Details</h2>
+<p id="special">Admission No: 2610990342</p>
+<h2>Contact Information</h2>
+<label for="email">Email:</label>
+<input type="text" id="email" placeholder="Enter email">
+<br><br>
+<button type="button" onclick="alert('Profile submitted!')">
+Submit Profile
+</button>
+</section>
+<footer style="text-align: center;">
+<p>© 2026 Student Profile Webpage</p>
+</footer>
+</body>
+</html>
