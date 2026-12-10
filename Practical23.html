@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        nav {
+            background-color: #2563eb;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 25px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #eef2ff;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #172554;
+            margin-bottom: 10px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #2563eb;
+            color: white;
+            padding: 10px 18px;
+            margin-top: 12px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .button:hover,
+        .button:focus {
+            background-color: #172554;
+        }
+
+        a:focus,
+        button:focus {
+            outline: 3px solid orange;
+            outline-offset: 3px;
+        }
+
+        footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .courses {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 500px) {
+            .courses {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Learning, Innovation and Excellence</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <section id="home">
+            <h2>Welcome to Chitkara University</h2>
+            <p>Explore academic programs, student activities and learning opportunities at Chitkara University.</p>
+            <a href="https://www.chitkara.edu.in/" class="button" target="_blank" rel="noopener noreferrer">
+                Official Website
+            </a>
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Chitkara University focuses on quality education, innovation, practical learning and student development.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+
+            <div class="courses">
+
+                <div class="card">
+                    <h3>Computer Science</h3>
+                    <p>Learn programming, software development and computer technologies.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Mechanical Engineering</h3>
+                    <p>Study machines, manufacturing and engineering design.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Business Administration</h3>
+                    <p>Develop management, communication and business skills.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Visit the official Chitkara University website for more information.</p>
+            <a href="https://www.chitkara.edu.in/" class="button">
+                Contact University
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Chitkara University | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
